@@ -2,6 +2,10 @@
 old web/
 *.bak
 *.tmp
+node_modules/
+sanity-studio/node_modules/
+sanity-studio/dist/
+sanity-studio/.sanity/
 
 # Archivos multimedia pesados no enlazados en la web
 videos/

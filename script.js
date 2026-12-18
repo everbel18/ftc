@@ -52,7 +52,15 @@
                 'tripadvisor': 'TripAdvisor',
                 'chatgpt': 'ChatGPT',
                 'chatgpt.com': 'ChatGPT',
+                'openai': 'ChatGPT',
+                'gemini': 'Gemini',
+                'gemini.google.com': 'Gemini',
                 'perplexity': 'Perplexity',
+                'perplexity.ai': 'Perplexity',
+                'claude': 'Claude AI',
+                'claude.ai': 'Claude AI',
+                'copilot': 'Microsoft Copilot',
+                'copilot.microsoft.com': 'Microsoft Copilot',
                 'youtube': 'YouTube',
                 'whatsapp': 'WhatsApp',
                 'bing': 'Bing'
@@ -69,7 +77,22 @@
                 const isInternal = currentHost && (refHost === currentHost || refHost.endsWith('freewalkingtourcartagena.com'));
 
                 if (!isInternal) {
-                    if (refHost.includes('google.')) {
+                    if (refHost.includes('gemini.google.com') || refHost.includes('bard.google.com')) {
+                        detectedSource = 'Gemini';
+                        detectedSlug = 'gemini';
+                    } else if (refHost.includes('chatgpt.com') || refHost.includes('openai.com')) {
+                        detectedSource = 'ChatGPT';
+                        detectedSlug = 'chatgpt';
+                    } else if (refHost.includes('perplexity.ai')) {
+                        detectedSource = 'Perplexity';
+                        detectedSlug = 'perplexity';
+                    } else if (refHost.includes('claude.ai')) {
+                        detectedSource = 'Claude AI';
+                        detectedSlug = 'claude';
+                    } else if (refHost.includes('copilot.microsoft.com')) {
+                        detectedSource = 'Microsoft Copilot';
+                        detectedSlug = 'copilot';
+                    } else if (refHost.includes('google.')) {
                         detectedSource = 'Google';
                         detectedSlug = 'google';
                     } else if (refHost.includes('instagram.com')) {
@@ -84,15 +107,6 @@
                     } else if (refHost.includes('tripadvisor.')) {
                         detectedSource = 'TripAdvisor';
                         detectedSlug = 'tripadvisor';
-                    } else if (refHost.includes('chatgpt.com') || refHost.includes('openai.com')) {
-                        detectedSource = 'ChatGPT';
-                        detectedSlug = 'chatgpt';
-                    } else if (refHost.includes('perplexity.ai')) {
-                        detectedSource = 'Perplexity';
-                        detectedSlug = 'perplexity';
-                    } else if (refHost.includes('claude.ai')) {
-                        detectedSource = 'Claude AI';
-                        detectedSlug = 'claude';
                     } else if (refHost.includes('youtube.com') || refHost.includes('youtu.be')) {
                         detectedSource = 'YouTube';
                         detectedSlug = 'youtube';

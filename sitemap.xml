@@ -658,4 +658,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.freewalkingtourcartagena.com/plan-your-trip.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freewalkingtourcartagena.com/plan-your-trip.html"/>
   </url>
+  <!-- BLOG POSTS START -->
+  <url>
+    <loc>https://www.freewalkingtourcartagena.com/blog</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- BLOG POSTS END -->
 </urlset>
